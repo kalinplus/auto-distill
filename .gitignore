@@ -1,0 +1,21 @@
+# Privacy and generated data boundaries
+workspace/
+output/
+data/
+profiles/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python & tooling
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# OS
+.DS_Store
